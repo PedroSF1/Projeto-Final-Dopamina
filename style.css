@@ -1,0 +1,88 @@
+/* Configurações Globais */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.7;
+    color: #333; /* Cor do texto DENTRO dos blocos brancos */
+}
+
+body {
+    /* ============================================
+    AQUI ESTÁ O NOVO DEGRADÊ DE AZUL ESCURO:
+    Um gradiente mais complexo e bem visível.
+    ============================================
+    */
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    
+    background-attachment: fixed; /* O degradê fica fixo durante o scroll */
+    min-height: 100vh;
+}
+
+/* Cabeçalho Principal */
+header {
+    text-align: center;
+    padding: 50px 20px 30px 20px;
+    /* MUDANÇA: Cor do texto do título para branco */
+    color: #ffffff; 
+}
+
+header h1 {
+    font-size: 2.8em;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Container Principal dos Blocos */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 20px;
+}
+
+/* O Bloco de Tópico (O efeito flutuante) */
+.topic-block {
+    background: #ffffff; 
+    width: 90%; 
+    max-width: 800px; 
+    margin-bottom: 30px; 
+    padding: 30px;
+    border-radius: 12px; 
+    
+    /* Sombra ajustada para o fundo escuro (mais sutil) */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Interatividade: Efeito ao passar o mouse */
+.topic-block:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3); 
+}
+
+/* Títulos dentro dos blocos (continua o mesmo) */
+.topic-block h2 {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #004a99; 
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #eef; 
+}
+
+.topic-block p, .topic-block ul {
+    font-size: 1.1em;
+    font-weight: 300; 
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 25px;
+    /* MUDANÇA: Cor do texto do rodapé para cinza claro */
+    color: #f0f0f0;
+    font-weight: 400;
+    margin-top: 20px;
+}
